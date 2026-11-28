@@ -63,7 +63,7 @@ Here is my tutorial guide on how to make an e-portfolio: [Tutorial](https://nc50
 
 ## OM620 Tools and Technology Safety Stock Assignment
 This is a course assignment, from OM620 Tools and Technology, where we got to calculate safety stock from provided transactional data. 
-[Safety Stock](OM620_SafetyStock-Assignment/index.md)
+[Safety Stock](https://github.com/NC509/NC509.github.io/blob/main/OM620_SafetyStock-Assignment/index.md)
 
 # Relevant Skills
 1. Excel VBA
