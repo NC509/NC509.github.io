@@ -61,6 +61,10 @@ _Business Analytics Student Society Officer, Director of Operations_
 # Projects
 Here is my tutorial guide on how to make an e-portfolio: [Tutorial](https://nc509.github.io/E-Portfolio%20Tutorial/)
 
+## OM620 Tools and Technology Safety Stock Assignment
+This is a course assignment, from OM620 Tools and Technology, where we got to calculate safety stock from provided transactional data. 
+[Safety Stock]()
+
 # Relevant Skills
 1. Excel VBA
 1. Power Bi
