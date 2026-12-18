@@ -44,21 +44,7 @@ _Business Analytics Student Society Officer, Director of Operations_
     1. Introduction to Data Mining
     1. Advanced Data Mining. 
 
-# Analytics Projects
-
-### Project 1
-```
-# Project is under construction
-# This project will be posted by the end of December 2026.
-```
-
-### Project 2
-```
-# Project is under construction
-# This project will be posted by the end of December 2026.
-```
-
-# Projects
+#Analytics Projects
 Here is my tutorial guide on how to make an e-portfolio: [Tutorial](https://nc509.github.io/E-Portfolio%20Tutorial/)
 
 ## OM620 Tools and Technology Safety Stock Assignment
