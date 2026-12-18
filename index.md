@@ -44,12 +44,18 @@ _Business Analytics Student Society Officer, Director of Operations_
     1. Introduction to Data Mining
     1. Advanced Data Mining. 
 
-#Analytics Projects
+# Analytics Projects
+
+## Portfolio Turorial 
 Here is my tutorial guide on how to make an e-portfolio: [Tutorial](https://nc509.github.io/E-Portfolio%20Tutorial/)
 
 ## OM620 Tools and Technology Safety Stock Assignment
 This is a course assignment, from OM620 Tools and Technology, where we got to calculate safety stock from provided transactional data. 
 [Safety Stock](https://nc509.github.io/OM620_SafetyStock-Assignment/)
+
+## OM621 Advanced Visual Analytics Assignments:
+This is a demonstration of the work we have completed for this course. We explore the power of story telling with data within the context of transportation analysis. 
+`Apply link here`
 
 # Relevant Skills
 1. Excel VBA
