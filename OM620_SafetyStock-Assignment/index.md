@@ -96,3 +96,6 @@ mts_df["safety_stock_95"].mean()
 
 ## Conclusion
 There demonstrated we have calculated the safety stock for the provided transactional data. To look through the code and commentary for this please refer to the "Completed Notebook" folder within my "OM620-Tools-Technologies" repository. 
+
+
+[Back to main page](https://nc509.github.io/)
