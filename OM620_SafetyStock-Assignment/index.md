@@ -70,7 +70,7 @@ The code and result to get to this calculation is the following:
 #Sort for largest
 mts_df.sort_values(by="safety_stock_95", ascending=False).head(1)
 ```
-<img width="1000" height="85" alt="Screenshot 2026-11-27 160510" src="https://github.com/user-attachments/assets/f7240c92-5ff6-43f2-a2de-d81c26f0a445" />
+<img width="500" height="50" alt="Screenshot 2026-11-27 160510" src="https://github.com/user-attachments/assets/f7240c92-5ff6-43f2-a2de-d81c26f0a445" />
 
 
 
@@ -82,7 +82,7 @@ The code and result to get to this calculation is the following:
 #Sort for smallest
 mts_df.sort_values(by="safety_stock_95").head(1)
 ```
-<img width="1000" height="85" alt="image" src="https://github.com/user-attachments/assets/d1d410d2-1bbe-4524-bf90-69709eac14b7" />
+<img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/d1d410d2-1bbe-4524-bf90-69709eac14b7" />
 
 
 The average safety stock across all SKUs is about 103.6 units, meaning on average this company would want to plan on bringing in about 100 extra items that are finished goods and made to stock to avoid the risk of a stock out. 
