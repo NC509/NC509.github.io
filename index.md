@@ -55,7 +55,7 @@ This is a course assignment, from OM620 Tools and Technology, where we got to ca
 
 ## OM621 Advanced Visual Analytics Assignments:
 This is a demonstration of the work we have completed for this course. We explore the power of story telling with data within the context of transportation analysis. 
-`Apply link here`
+[OM621 Advanced Visual Analytics Work](https://nc509.io/OM621_Adv_Visual_Analytics/)
 
 # Relevant Skills
 1. Excel VBA
